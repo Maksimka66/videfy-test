@@ -1,0 +1,35 @@
+@mixin general-reqular {
+    font-family: 'General Sans', sans-serif;
+    font-weight: 400;
+}
+
+@mixin general-medium {
+    font-family: 'General Sans', sans-serif;
+    font-weight: 500;
+}
+
+@mixin general-semibold {
+    font-family: 'General Sans', sans-serif;
+    font-weight: 600;
+}
+
+@mixin manrope-reqular {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+}
+
+@mixin manrope-medium {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+}
+
+@mixin manrope-semibold {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+}
+
+@mixin flex-container-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,21 @@
+export default function BurgerIcon() {
+    return (
+        <svg
+            width='24'
+            height='24'
+            viewBox='0 0 24 24'
+            fill='none'
+            xmlns='http://www.w3.org/2000/svg'
+        >
+            <path
+                d='M4 7H20M4 12.3333H20M4 17.6667H20'
+                stroke='white'
+                stroke-opacity='0.6'
+                stroke-width='1.77778'
+                stroke-linecap='round'
+                stroke-linejoin='round'
+            />
+        </svg>
+    )
+}
+

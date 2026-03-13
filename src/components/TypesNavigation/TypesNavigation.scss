@@ -1,0 +1,29 @@
+.types-nav {
+    margin-bottom: 24px;
+
+    &__list {
+        display: flex;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    &__link {
+        @include general-medium;
+
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 14px;
+        line-height: 1.71;
+        color: #FFFFFFB2;
+    }
+
+    &__link.active {
+        color: aliceblue;
+    }
+
+    &__stars {
+        // fill: currentColor;
+        stroke: currentColor;
+    }
+}

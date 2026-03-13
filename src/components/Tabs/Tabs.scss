@@ -1,0 +1,25 @@
+.tabs-container {
+    @include flex-container-center;
+
+    margin-bottom: 8px;
+
+    &__button-layout{
+        display: flex;
+        border: 1px solid #FFFFFF0F;
+        border-radius: 6px;
+        margin: 0 auto
+    }
+
+    &__button {
+        @include general-reqular;
+
+        font-size: 14px;
+        line-height: 1;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-bottom: 5px;
+        padding-top: 3px;
+        color: #FFFFFFB2;
+        background-color: transparent;
+    }
+}

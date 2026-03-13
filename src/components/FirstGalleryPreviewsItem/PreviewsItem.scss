@@ -1,0 +1,26 @@
+.item-layout {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    margin-left: 16px;
+
+    &__scene {
+        @include general-medium;
+    
+        font-size: 12px;
+        line-height: 20px;
+        letter-spacing: 0.03em;
+        color: #F1F1F1B3;
+        text-align: left;
+    }
+    
+    &__text {
+        @include general-reqular;
+    
+        font-size: 14px;
+        line-height: 22px;
+        letter-spacing: 0.02em;
+        color: #FFFFFFB3;
+    }
+}

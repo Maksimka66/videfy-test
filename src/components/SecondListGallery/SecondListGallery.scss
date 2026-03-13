@@ -1,0 +1,27 @@
+.second-gallery-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        &--none-layout {
+            height: 91.94px;
+            border: 1px solid #FFFFFF14;
+            border-radius: 8px;
+            background: linear-gradient(#FFFFFF14, #FFFFFF0A);
+        }
+    }
+
+    &__text {
+        @include general-medium;
+
+        color: #ffffff;
+        font-size: 12px;
+        line-height: 1.2;
+        letter-spacing: 0.04em;
+    }
+}

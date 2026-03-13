@@ -1,0 +1,76 @@
+.tooltip-layout {
+    position: relative;
+    
+    &__content {
+            position: absolute;
+            padding-top: 4px;
+            padding-left: 6px;
+            padding-right: 6px;
+            padding-bottom: 6px;
+            top: calc(100% + 12px);
+            right: 50%;
+            transform: translateX(50%);
+            width: 225px;
+            flex-direction: column;
+            gap: 2px;
+            border: 1px solid #FFFFFF14;
+            border-radius: 8px;
+            display: none;
+            display: flex;
+            background-color: #0818238F;
+            backdrop-filter: blur(24px);
+          
+            &::before {
+                content: '';
+                right: 50%;
+                transform: translateX(50%);
+                display: block;
+                position: absolute;
+                top: -8px;
+                border: 20px solid #0818238F;
+                border-top: none;
+                border-left-color: transparent;
+                border-right-color: transparent;
+                z-index: 2;
+            }
+
+            &::after {
+                content: '';
+                right: 50%;
+                transform: translateX(50%);
+                display: block;
+                position: absolute;
+                top: -10px;
+                border: 22px solid #FFFFFF14;
+                border-top: none;
+                border-left-color: transparent;
+                border-right-color: transparent;
+                z-index: 1;
+            }
+    }
+
+    &:hover &__content {
+        display: flex
+    }
+
+    &__title {
+        @include general-medium;
+        color: $blue-color;
+
+        font-size: 12px;
+        line-height: 1.67;
+        letter-spacing: 0.02em;
+    }
+
+    &__text {
+        @include general-reqular;
+
+        color: #FFFFFFB2;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    &__btn {
+        background-color: transparent;
+    }
+}

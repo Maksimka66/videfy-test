@@ -1,0 +1,22 @@
+*, 
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+button {
+    display: block;
+    border: none;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+input {
+    border: none;
+    outline: none;
+}

@@ -1,0 +1,28 @@
+.filter {
+    @include flex-container-center;
+
+    padding: 6px 16px;
+    gap: 4px;
+    border: 1px solid #FFFFFF14;
+    border-radius: 24px;
+    margin-bottom: 12px;
+
+    &__icon {
+        fill: #FFFFFF33;
+        width: 17px;
+        height: 17px;
+    }
+
+    &__field {
+        background-color: transparent;
+        width: 100%;
+        color: #ffffff;
+
+        ::placeholder {
+        @include general-reqular;
+
+        font-size: 14px;
+        line-height: 24px;
+        }
+    }
+}

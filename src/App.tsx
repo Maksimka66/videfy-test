@@ -1,35 +1,29 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Navigate, Route, Routes } from 'react-router-dom'
+import Header from './components/Header/Header'
+import ListsNavigation from './components/ListsNavigation/ListsNavigation'
+import Layout from './shared/Layout/Layout'
+import FirstListPage from './pages/FirstListPage/FirstListPage'
+import SecondListPage from './pages/SecondListPage/SecondListPage'
+
+import './App.scss'
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    return (
+        <>
+            <Header />
+            <Layout>
+                <ListsNavigation />
+                <Routes>
+                    <Route path='/' element={<Navigate to='/first' replace />}></Route>
+                    <Route path='/first' element={<FirstListPage />}></Route>
+                    <Route path='/second' element={<SecondListPage />}></Route>
+                    {/* <Route path='/third' element={}></Route>
+                    <Route path='/fourth' element={}></Route> */}
+                </Routes>
+            </Layout>
+        </>
+    )
 }
 
 export default App
+
