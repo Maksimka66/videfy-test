@@ -6,22 +6,15 @@
     &__item {
         display: flex;
         flex-direction: column;
-        gap: 6px;
+        cursor: grab;
+        border-radius: 8px;
 
-        &--none-layout {
-            height: 91.94px;
-            border: 1px solid #FFFFFF14;
-            border-radius: 8px;
-            background: linear-gradient(#FFFFFF14, #FFFFFF0A);
+        &--grabbed {
+            padding: 8px;
+            border: 1px solid #ffffff14;
+            background-color: #001829cc;
+            backdrop-filter: blur(24px);
         }
     }
-
-    &__text {
-        @include general-medium;
-
-        color: #ffffff;
-        font-size: 12px;
-        line-height: 1.2;
-        letter-spacing: 0.04em;
-    }
 }
+

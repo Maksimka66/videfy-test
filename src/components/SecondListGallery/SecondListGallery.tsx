@@ -1,22 +1,26 @@
+import SecondGalleryListItem from '../SecondGalleryListItem/SecondGalleryListItem'
 import { secondGalleryPreviews } from '../../photoData/secondGallery/previews'
+
 import './SecondListGallery.scss'
 
 export default function SecondListGallery() {
     return (
-        <>
-            <ul className='second-gallery-list'>
-                <li key={0} className='second-gallery-list__item'>
-                    <div className='second-gallery-list__item--none-layout'></div>
-                    <span className='second-gallery-list__text'>None</span>
-                </li>
-                {secondGalleryPreviews.map((item) => (
-                    <li key={item.id} className='second-gallery-list__item'>
-                        <img src={item.src} alt={item.description} className='' />
-                        <span className='second-gallery-list__text'>{item.description}</span>
+        <ul className='second-gallery-list'>
+            {secondGalleryPreviews.map((item) => {
+                return (
+                    <li
+                        key={item.id}
+                        className={
+                            item.id !== 0
+                                ? 'second-gallery-list__item'
+                                : 'second-gallery-list__item--no-content'
+                        }
+                    >
+                        <SecondGalleryListItem picture={item} />
                     </li>
-                ))}
-            </ul>
-        </>
+                )
+            })}
+        </ul>
     )
 }
 

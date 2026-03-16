@@ -1,5 +1,9 @@
 export const secondGalleryPreviews = [
     {
+        id: 0,
+        description: 'None'
+    },
+    {
         id: 1,
         src: '../../../photos/secondList/previews/fieldAndMoon.png',
         description: 'Object 1'

@@ -1,0 +1,36 @@
+.second-gallery-list {
+    &__content-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        cursor: grab;
+
+        &--no-content {
+            height: 91.94px;
+            border-radius: 8px;
+            border: 1px solid #ffffff14;
+            background: linear-gradient(#ffffff14, #ffffff0a);
+            justify-content: space-between;
+        }
+    }
+
+    &__text {
+        @include general-medium;
+
+        color: #ffffff;
+        font-size: 12px;
+        line-height: 1.2;
+        letter-spacing: 0.04em;
+    }
+
+    &__img {
+        display: block;
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    &__img--dragging {
+        opacity: 1;
+    }
+}
+
